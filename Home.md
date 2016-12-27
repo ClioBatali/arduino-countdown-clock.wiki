@@ -1,1 +1,1 @@
-Welcome to the arduino-countdown-clock wiki!
+Home base for my one-week countdown clock build, started December 2016.
